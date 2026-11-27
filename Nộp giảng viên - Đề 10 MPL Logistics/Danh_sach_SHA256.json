@@ -1,0 +1,562 @@
+[
+  {
+    "path": "00 - Hướng dẫn xem bài nộp.md",
+    "bytes": 5200,
+    "sha256": "c8d09e0b488bb33f5a5edf92409eab2a94f4b1099b4d9d78d6af24a4deb3d975"
+  },
+  {
+    "path": "01 - Báo cáo nhóm đề 10.docx",
+    "bytes": 1772922,
+    "sha256": "d472345fc72c55dbdcdc7c13bb4ba70e42b2d750ea2a695efd33221213fa2718"
+  },
+  {
+    "path": "02 - Báo cáo cá nhân/SV1 - Đặng Thái An.docx",
+    "bytes": 31425,
+    "sha256": "971e596352ebc3ce99130c1d91548fd24f27b28edf4fc410e36f21fda990340f"
+  },
+  {
+    "path": "02 - Báo cáo cá nhân/SV2 - Phạm Minh Đức.docx",
+    "bytes": 31144,
+    "sha256": "4060ad9b9a5f94df7965e0da0fe7f15c5a801a1811fd5ca4389c91a38233de37"
+  },
+  {
+    "path": "02 - Báo cáo cá nhân/SV3 - Vũ Tiến Đạt.docx",
+    "bytes": 31251,
+    "sha256": "df735da37e64be914180f69e888ea6bfe75de1f3fac724d3e49127a83503bede"
+  },
+  {
+    "path": "02 - Báo cáo cá nhân/SV4 - Trần Thị Lan Anh.docx",
+    "bytes": 31490,
+    "sha256": "35df1dc8d7bbff08770caa0566c48a33bb2c5bba078e42223b8a89997ef38fe5"
+  },
+  {
+    "path": "03 - Thiết kế và dự toán/01 - Hiện trạng MPL.png",
+    "bytes": 70746,
+    "sha256": "c2e84a05229b4e42e977e00beb096c9e28b7abaea608b8b84350350010678803"
+  },
+  {
+    "path": "03 - Thiết kế và dự toán/02 - Kiến trúc sau chuyển đổi.png",
+    "bytes": 93270,
+    "sha256": "02b7e10f0bd12dee6fd8a7cbf0196e9472f22c160a0e5a0162287b6716d6f132"
+  },
+  {
+    "path": "03 - Thiết kế và dự toán/03 - Luồng chuyển đổi và quay lui.png",
+    "bytes": 66035,
+    "sha256": "4907e08671f6bfe1993893552d4bd83c49a1bb803419d9dae227b5cec495d5a8"
+  },
+  {
+    "path": "03 - Thiết kế và dự toán/Bảng chi phí giả định.csv",
+    "bytes": 995,
+    "sha256": "7034d64036b5b7d3fdfa936d6aa6b99a2241132e6985aa0f6641f5b19e8bd42d"
+  },
+  {
+    "path": "03 - Thiết kế và dự toán/Bảng tài nguyên IP và quyền.csv",
+    "bytes": 502,
+    "sha256": "154b931e3650f408a261d6bf014a30ec3b34757717709b9885cc0427eba8ce20"
+  },
+  {
+    "path": "03 - Thiết kế và dự toán/Sơ đồ luồng truy cập.mmd",
+    "bytes": 356,
+    "sha256": "695c4090010586f74ba6976768321f8998c3d2b33c7951b13a1cfc7df0d05c29"
+  },
+  {
+    "path": "04 - Video demo/01 - Demo trực tiếp KT1-KT3.mp4",
+    "bytes": 25217373,
+    "sha256": "4c08d86f16695c17fe5c4f5c9aed604566dfaf3878506419508a898071c75519"
+  },
+  {
+    "path": "04 - Video demo/02 - Minh họa tham khảo/Chương mục video minh họa.txt",
+    "bytes": 795,
+    "sha256": "90c23770b97cc8f15aa282f2c95605568604cdf130bfc16659bffe303781a13f"
+  },
+  {
+    "path": "04 - Video demo/02 - Minh họa tham khảo/Kịch bản phân vai.md",
+    "bytes": 2338,
+    "sha256": "3a7a86f71c6ee7b73bc0402f2807bcff3e31b5495ba8fe237525dfbcb4dee51d"
+  },
+  {
+    "path": "04 - Video demo/02 - Minh họa tham khảo/Video minh họa 6 phút.mp4",
+    "bytes": 1645524,
+    "sha256": "213a264a0a704b47e1c41dc33084b39bdc016581ba7b24d55db4f14d7924c5ae"
+  },
+  {
+    "path": "04 - Video demo/Cách xem video.md",
+    "bytes": 1008,
+    "sha256": "b6751d97322befbf1bef9c55d41ab7902876fc17db1b51871173d6db936d8ce9"
+  },
+  {
+    "path": "05_Minh_chung_kiem_thu/01_Docker_cua_bao_cao/container_inspect.json",
+    "bytes": 19751,
+    "sha256": "a17c286f454cb66516143f6ee234d30baa05525ef534e32ddfca65598d536fef"
+  },
+  {
+    "path": "05_Minh_chung_kiem_thu/01_Docker_cua_bao_cao/cutover_route.json",
+    "bytes": 45,
+    "sha256": "52391eaf1f12f11de17715c4b8e781e8999ffc6f47d2e5c73ef629ecb421859a"
+  },
+  {
+    "path": "05_Minh_chung_kiem_thu/01_Docker_cua_bao_cao/docker_version.json",
+    "bytes": 1146,
+    "sha256": "f3d2547b86672f31ee7cc1c5d81da3707d35d58d1b0c3726960aa40fcb6b15af"
+  },
+  {
+    "path": "05_Minh_chung_kiem_thu/01_Docker_cua_bao_cao/environment.json",
+    "bytes": 461,
+    "sha256": "131a6e60798b3ffaca8e89ac4997cde75224da450da993189cabe87ad5f15b89"
+  },
+  {
+    "path": "05_Minh_chung_kiem_thu/01_Docker_cua_bao_cao/events.jsonl",
+    "bytes": 985,
+    "sha256": "4ad1bb9f971e2d6cbabbaec411321250e72de1a57c2559db419708bf8d1165ec"
+  },
+  {
+    "path": "05_Minh_chung_kiem_thu/01_Docker_cua_bao_cao/gateway.log",
+    "bytes": 1814,
+    "sha256": "342f1842e56e7fef195ea699c171c0461d798fc42bdd3c24c7c1abb3da873e91"
+  },
+  {
+    "path": "05_Minh_chung_kiem_thu/01_Docker_cua_bao_cao/KT1_data.json",
+    "bytes": 27005,
+    "sha256": "59ca45c66d9e1b4e6532946db72ab42e79412ba4ea0f7012df315fbdece78424"
+  },
+  {
+    "path": "05_Minh_chung_kiem_thu/01_Docker_cua_bao_cao/KT1_http.json",
+    "bytes": 257,
+    "sha256": "22cf5be779cdb76e322bf3fe1e999fad329a8f1137c1db80bfa82c8e0ffd8170"
+  },
+  {
+    "path": "05_Minh_chung_kiem_thu/01_Docker_cua_bao_cao/KT2_data.json",
+    "bytes": 27005,
+    "sha256": "59ca45c66d9e1b4e6532946db72ab42e79412ba4ea0f7012df315fbdece78424"
+  },
+  {
+    "path": "05_Minh_chung_kiem_thu/01_Docker_cua_bao_cao/KT2_http.json",
+    "bytes": 257,
+    "sha256": "31518311c4d9b8d6f8e57b0b463a39ee3fcb11508491fcc6e5456cad7a197bdb"
+  },
+  {
+    "path": "05_Minh_chung_kiem_thu/01_Docker_cua_bao_cao/KT3_data.json",
+    "bytes": 27005,
+    "sha256": "59ca45c66d9e1b4e6532946db72ab42e79412ba4ea0f7012df315fbdece78424"
+  },
+  {
+    "path": "05_Minh_chung_kiem_thu/01_Docker_cua_bao_cao/KT3_http.json",
+    "bytes": 257,
+    "sha256": "d5afb3c265f26747d0f8958e3ab04b47d5fc94f621420bab321e7148d2a5f403"
+  },
+  {
+    "path": "05_Minh_chung_kiem_thu/01_Docker_cua_bao_cao/negative_manifest.json",
+    "bytes": 169,
+    "sha256": "2c2c9bd15dfb22a67217c842a2f27b4f5d596dea6942382332e4ae0796634ecd"
+  },
+  {
+    "path": "05_Minh_chung_kiem_thu/01_Docker_cua_bao_cao/probes.csv",
+    "bytes": 832,
+    "sha256": "0fadc2ff5486f8a89375a380bed23c499aba5f8c994cacbe07f89a9f2bcd6621"
+  },
+  {
+    "path": "05_Minh_chung_kiem_thu/01_Docker_cua_bao_cao/rollback_route.json",
+    "bytes": 45,
+    "sha256": "4671f144da976fd1dc868992432f8e707efb12a89ad97d8fcdd3e05379f43386"
+  },
+  {
+    "path": "05_Minh_chung_kiem_thu/01_Docker_cua_bao_cao/rollback_timing.json",
+    "bytes": 409,
+    "sha256": "824f7dca2deb157172b51d9e3064101b987f08f79aae2f9681cb8dcb0cee77e2"
+  },
+  {
+    "path": "05_Minh_chung_kiem_thu/01_Docker_cua_bao_cao/source.log",
+    "bytes": 590,
+    "sha256": "7f938a184d2bf0a2f10c356af9227d73bcee50c078cd01586913556f4a9d921a"
+  },
+  {
+    "path": "05_Minh_chung_kiem_thu/01_Docker_cua_bao_cao/source_manifest.json",
+    "bytes": 532,
+    "sha256": "587bfc20bfe1ce3157ba18828e2e2e7d5fa2ed70a4cd5968ad0d99569bc465a8"
+  },
+  {
+    "path": "05_Minh_chung_kiem_thu/01_Docker_cua_bao_cao/summary.json",
+    "bytes": 1005,
+    "sha256": "b07ae5fc2ca778df697528cb44fa843b668e099bea88b4e081e311215329b626"
+  },
+  {
+    "path": "05_Minh_chung_kiem_thu/01_Docker_cua_bao_cao/target.log",
+    "bytes": 1750,
+    "sha256": "30e5ac2718badeb1f26e95c5b521ba1e0c673e4da9cfd6b5510adf32ef21d902"
+  },
+  {
+    "path": "05_Minh_chung_kiem_thu/01_Docker_cua_bao_cao/target_manifest.json",
+    "bytes": 532,
+    "sha256": "587bfc20bfe1ce3157ba18828e2e2e7d5fa2ed70a4cd5968ad0d99569bc465a8"
+  },
+  {
+    "path": "05_Minh_chung_kiem_thu/01_Docker_cua_bao_cao/test_results.csv",
+    "bytes": 1293,
+    "sha256": "265cad233003dcad841a1773f4995c6ea0be63770905249a32fcc6caffc76b52"
+  },
+  {
+    "path": "05_Minh_chung_kiem_thu/01_Docker_cua_bao_cao/transfer.zip",
+    "bytes": 2207,
+    "sha256": "d09287a04247b8bb424b2129e544e3d83aba06f727845d6917e053fc83d51ac8"
+  },
+  {
+    "path": "05_Minh_chung_kiem_thu/02_Docker_cua_video_minh_hoa/container_inspect.json",
+    "bytes": 19752,
+    "sha256": "5875d03b8befaa3aa338828d9553c8a3c981668491dd64b5e7ae4fbdf4bc121a"
+  },
+  {
+    "path": "05_Minh_chung_kiem_thu/02_Docker_cua_video_minh_hoa/cutover_route.json",
+    "bytes": 45,
+    "sha256": "52391eaf1f12f11de17715c4b8e781e8999ffc6f47d2e5c73ef629ecb421859a"
+  },
+  {
+    "path": "05_Minh_chung_kiem_thu/02_Docker_cua_video_minh_hoa/docker_version.json",
+    "bytes": 1146,
+    "sha256": "f3d2547b86672f31ee7cc1c5d81da3707d35d58d1b0c3726960aa40fcb6b15af"
+  },
+  {
+    "path": "05_Minh_chung_kiem_thu/02_Docker_cua_video_minh_hoa/environment.json",
+    "bytes": 461,
+    "sha256": "fb2ad5a49e8f53448b3527fabbf87ff2e7493d36b609bdf4931cf81267dd90be"
+  },
+  {
+    "path": "05_Minh_chung_kiem_thu/02_Docker_cua_video_minh_hoa/events.jsonl",
+    "bytes": 984,
+    "sha256": "c5cb5efb5a0caac597e900edeee6967e08ec2f87bcc05189259554fb0cd57dd4"
+  },
+  {
+    "path": "05_Minh_chung_kiem_thu/02_Docker_cua_video_minh_hoa/gateway.log",
+    "bytes": 2594,
+    "sha256": "bf4e73b79adff589a3e46f62a32ebb23d0cbf6116f69b03463b2caa2464b3a4c"
+  },
+  {
+    "path": "05_Minh_chung_kiem_thu/02_Docker_cua_video_minh_hoa/KT1_data.json",
+    "bytes": 27005,
+    "sha256": "59ca45c66d9e1b4e6532946db72ab42e79412ba4ea0f7012df315fbdece78424"
+  },
+  {
+    "path": "05_Minh_chung_kiem_thu/02_Docker_cua_video_minh_hoa/KT1_http.json",
+    "bytes": 257,
+    "sha256": "acda2db3771fdba04de09b2fa48de07280f529a3e5a5124d323fb721db1751bf"
+  },
+  {
+    "path": "05_Minh_chung_kiem_thu/02_Docker_cua_video_minh_hoa/KT2_data.json",
+    "bytes": 27005,
+    "sha256": "59ca45c66d9e1b4e6532946db72ab42e79412ba4ea0f7012df315fbdece78424"
+  },
+  {
+    "path": "05_Minh_chung_kiem_thu/02_Docker_cua_video_minh_hoa/KT2_http.json",
+    "bytes": 257,
+    "sha256": "63e890355cf767fae95bbd48bf9dbecf23c573a1413fabab8db388a1db75084d"
+  },
+  {
+    "path": "05_Minh_chung_kiem_thu/02_Docker_cua_video_minh_hoa/KT3_data.json",
+    "bytes": 27005,
+    "sha256": "59ca45c66d9e1b4e6532946db72ab42e79412ba4ea0f7012df315fbdece78424"
+  },
+  {
+    "path": "05_Minh_chung_kiem_thu/02_Docker_cua_video_minh_hoa/KT3_http.json",
+    "bytes": 257,
+    "sha256": "05749be317332ab7b0f1482b9569999b052bb440b027a44a61ea207e4043e7e0"
+  },
+  {
+    "path": "05_Minh_chung_kiem_thu/02_Docker_cua_video_minh_hoa/negative_manifest.json",
+    "bytes": 169,
+    "sha256": "da3664f3fb82d7e65041bcdcc829ef1a5e017c18aa821d4c3c87ed18ea417e1d"
+  },
+  {
+    "path": "05_Minh_chung_kiem_thu/02_Docker_cua_video_minh_hoa/probes.csv",
+    "bytes": 832,
+    "sha256": "8ef81b7d1a79a8461705b4768316cc968f73ef39f4e666671b799716a30073c8"
+  },
+  {
+    "path": "05_Minh_chung_kiem_thu/02_Docker_cua_video_minh_hoa/rollback_route.json",
+    "bytes": 45,
+    "sha256": "4671f144da976fd1dc868992432f8e707efb12a89ad97d8fcdd3e05379f43386"
+  },
+  {
+    "path": "05_Minh_chung_kiem_thu/02_Docker_cua_video_minh_hoa/rollback_timing.json",
+    "bytes": 408,
+    "sha256": "d611758a7937dda53d8b89c2d4c88d8560567282a57dbbab16825c30f171ef8e"
+  },
+  {
+    "path": "05_Minh_chung_kiem_thu/02_Docker_cua_video_minh_hoa/source.log",
+    "bytes": 936,
+    "sha256": "a8d0325d56efa82eb32c87c97a3d7447f2ac7943475832c532d109ac226a1fb5"
+  },
+  {
+    "path": "05_Minh_chung_kiem_thu/02_Docker_cua_video_minh_hoa/source_manifest.json",
+    "bytes": 532,
+    "sha256": "587bfc20bfe1ce3157ba18828e2e2e7d5fa2ed70a4cd5968ad0d99569bc465a8"
+  },
+  {
+    "path": "05_Minh_chung_kiem_thu/02_Docker_cua_video_minh_hoa/summary.json",
+    "bytes": 1004,
+    "sha256": "703ebc7d57555b11bf317582c2769f18fd79f235e68c962a406596ab6f8248b9"
+  },
+  {
+    "path": "05_Minh_chung_kiem_thu/02_Docker_cua_video_minh_hoa/target.log",
+    "bytes": 2020,
+    "sha256": "177645843698d45c1ef4b44b6c4effe93266ae3ecdc29e92447685b5e9b277f8"
+  },
+  {
+    "path": "05_Minh_chung_kiem_thu/02_Docker_cua_video_minh_hoa/target_manifest.json",
+    "bytes": 532,
+    "sha256": "587bfc20bfe1ce3157ba18828e2e2e7d5fa2ed70a4cd5968ad0d99569bc465a8"
+  },
+  {
+    "path": "05_Minh_chung_kiem_thu/02_Docker_cua_video_minh_hoa/test_results.csv",
+    "bytes": 1292,
+    "sha256": "029fdbf9f538c0f0af07902f8ccc67fa8e0063f02cf008a9395fc5b268030fea"
+  },
+  {
+    "path": "05_Minh_chung_kiem_thu/03_Chay_cuc_bo/cutover_route.json",
+    "bytes": 45,
+    "sha256": "52391eaf1f12f11de17715c4b8e781e8999ffc6f47d2e5c73ef629ecb421859a"
+  },
+  {
+    "path": "05_Minh_chung_kiem_thu/03_Chay_cuc_bo/environment.json",
+    "bytes": 443,
+    "sha256": "33fbbcf62b8bbcb8426dd744f73b55ff188f075434134c38b504348c05284896"
+  },
+  {
+    "path": "05_Minh_chung_kiem_thu/03_Chay_cuc_bo/events.jsonl",
+    "bytes": 985,
+    "sha256": "0a035e93d30b3043f54b697eae3d2f9f8e2ec1c682ee6f5f572533537b49b7d8"
+  },
+  {
+    "path": "05_Minh_chung_kiem_thu/03_Chay_cuc_bo/gateway.log",
+    "bytes": 1743,
+    "sha256": "0d7969a55fe3a248d1ffdc945fa7527b88c341d15dd0fdd815bb21de4df4c145"
+  },
+  {
+    "path": "05_Minh_chung_kiem_thu/03_Chay_cuc_bo/KT1_data.json",
+    "bytes": 27005,
+    "sha256": "59ca45c66d9e1b4e6532946db72ab42e79412ba4ea0f7012df315fbdece78424"
+  },
+  {
+    "path": "05_Minh_chung_kiem_thu/03_Chay_cuc_bo/KT1_http.json",
+    "bytes": 257,
+    "sha256": "9b9e0ae69e238b58cf3b679a86457e2d28151e8fcb3f5e94241c681c1fb39f96"
+  },
+  {
+    "path": "05_Minh_chung_kiem_thu/03_Chay_cuc_bo/KT2_data.json",
+    "bytes": 27005,
+    "sha256": "59ca45c66d9e1b4e6532946db72ab42e79412ba4ea0f7012df315fbdece78424"
+  },
+  {
+    "path": "05_Minh_chung_kiem_thu/03_Chay_cuc_bo/KT2_http.json",
+    "bytes": 257,
+    "sha256": "30055b2fc2d9e6bc6636887ccaa5fcb0a343bb350de172fa10eb3113296e4a0e"
+  },
+  {
+    "path": "05_Minh_chung_kiem_thu/03_Chay_cuc_bo/KT3_data.json",
+    "bytes": 27005,
+    "sha256": "59ca45c66d9e1b4e6532946db72ab42e79412ba4ea0f7012df315fbdece78424"
+  },
+  {
+    "path": "05_Minh_chung_kiem_thu/03_Chay_cuc_bo/KT3_http.json",
+    "bytes": 257,
+    "sha256": "95a688bad2ea98449bcef739c6a9b275a9eeab3944ac90fc23eca84dba558bf0"
+  },
+  {
+    "path": "05_Minh_chung_kiem_thu/03_Chay_cuc_bo/negative_manifest.json",
+    "bytes": 169,
+    "sha256": "6044414e59839cfc4c68d1664bd6c4c9ec15591d3949f1d3fcc4f18b8d9fcc62"
+  },
+  {
+    "path": "05_Minh_chung_kiem_thu/03_Chay_cuc_bo/probes.csv",
+    "bytes": 790,
+    "sha256": "668ee322d7c8373e51e737a8f8e50b8f519f787379f98a60551bc9c9f99963a2"
+  },
+  {
+    "path": "05_Minh_chung_kiem_thu/03_Chay_cuc_bo/rollback_route.json",
+    "bytes": 45,
+    "sha256": "4671f144da976fd1dc868992432f8e707efb12a89ad97d8fcdd3e05379f43386"
+  },
+  {
+    "path": "05_Minh_chung_kiem_thu/03_Chay_cuc_bo/rollback_timing.json",
+    "bytes": 409,
+    "sha256": "5528ed8633c6476ca991e156561b941f2f5079f5aa779d3384e08ff9c50416f5"
+  },
+  {
+    "path": "05_Minh_chung_kiem_thu/03_Chay_cuc_bo/source.log",
+    "bytes": 704,
+    "sha256": "4a5ed376f69156fab6a2f4f1a483092c66d30694c90e7a2e0cf3001fef8f9227"
+  },
+  {
+    "path": "05_Minh_chung_kiem_thu/03_Chay_cuc_bo/source_manifest.json",
+    "bytes": 532,
+    "sha256": "587bfc20bfe1ce3157ba18828e2e2e7d5fa2ed70a4cd5968ad0d99569bc465a8"
+  },
+  {
+    "path": "05_Minh_chung_kiem_thu/03_Chay_cuc_bo/summary.json",
+    "bytes": 987,
+    "sha256": "7696b5057a58af888678ad3efeb012495da7970eca3435d8d7326945a2914741"
+  },
+  {
+    "path": "05_Minh_chung_kiem_thu/03_Chay_cuc_bo/target.log",
+    "bytes": 1811,
+    "sha256": "4414bab56ffc5701edf1fcd2953e89a199330cf1bf70511c47ca7ab9c1b02739"
+  },
+  {
+    "path": "05_Minh_chung_kiem_thu/03_Chay_cuc_bo/target_manifest.json",
+    "bytes": 532,
+    "sha256": "587bfc20bfe1ce3157ba18828e2e2e7d5fa2ed70a4cd5968ad0d99569bc465a8"
+  },
+  {
+    "path": "05_Minh_chung_kiem_thu/03_Chay_cuc_bo/test_results.csv",
+    "bytes": 1293,
+    "sha256": "c051c14b2094688d8e54087d7acedfff90246fdc8bfe7e77bbe172deca97f0a5"
+  },
+  {
+    "path": "05_Minh_chung_kiem_thu/04_Anh_video_minh_hoa/01_nguon.png",
+    "bytes": 23804,
+    "sha256": "7251275aeff3b5834e56bf8c4832ea376d4ca9ded776c3809ead3e4e9dcbcc0e"
+  },
+  {
+    "path": "05_Minh_chung_kiem_thu/04_Anh_video_minh_hoa/02_du_lieu_nguon.png",
+    "bytes": 36396,
+    "sha256": "16ef9b454e92bfbc7ee6bac75847b2ca75b3987ab6e4a9891c2cd78e223874e2"
+  },
+  {
+    "path": "05_Minh_chung_kiem_thu/04_Anh_video_minh_hoa/03_dich.png",
+    "bytes": 23899,
+    "sha256": "331496ebb68207463653db286992ae311978182d628b2f42b6bdd450c08204ca"
+  },
+  {
+    "path": "05_Minh_chung_kiem_thu/04_Anh_video_minh_hoa/04_health_dich.png",
+    "bytes": 6660,
+    "sha256": "d7298128fd1c92e77e02c3aa611700ca79a63a1e43fe4c8f611d6c427c432f0c"
+  },
+  {
+    "path": "05_Minh_chung_kiem_thu/04_Anh_video_minh_hoa/05_loi_503.png",
+    "bytes": 6638,
+    "sha256": "4ea588d3dafe8e042c9efda4e64cb92cc626a161b897d0f97a592a27b389eb71"
+  },
+  {
+    "path": "05_Minh_chung_kiem_thu/04_Anh_video_minh_hoa/06_quay_ve_nguon.png",
+    "bytes": 23804,
+    "sha256": "7251275aeff3b5834e56bf8c4832ea376d4ca9ded776c3809ead3e4e9dcbcc0e"
+  },
+  {
+    "path": "05_Minh_chung_kiem_thu/04_Anh_video_minh_hoa/capture_metadata.json",
+    "bytes": 761,
+    "sha256": "8147f59bcab07b4edde1c7cb2c1b61a983871eea2b20807ee28360fa4ebcf7be"
+  },
+  {
+    "path": "05_Minh_chung_kiem_thu/04_Anh_video_minh_hoa/console_capture.txt",
+    "bytes": 1353,
+    "sha256": "c3f9d258c799003079dac192ee52ea03d6a41d3fd85e58b2c1f206b77a57fcc9"
+  },
+  {
+    "path": "05_Minh_chung_kiem_thu/Cách đọc minh chứng.md",
+    "bytes": 2024,
+    "sha256": "ea9e6eb50b168a6968a03edb6f495702c36f81291a07d040b05760378f68b98b"
+  },
+  {
+    "path": "06_Ma_nguon_va_chay_lai/Cau_hinh/Dinh_tuyen_dich_mau.json",
+    "bytes": 41,
+    "sha256": "048afe2c379b29a6e4fcb69adc4110da5d4838e383cc21a95613d1850c9dfa3f"
+  },
+  {
+    "path": "06_Ma_nguon_va_chay_lai/Cau_hinh/Dinh_tuyen_nguon_mau.json",
+    "bytes": 41,
+    "sha256": "57c07e37e8c8b0ddba617fb25871aefc093f2e87b6a55ff8122fabce80fab3a7"
+  },
+  {
+    "path": "06_Ma_nguon_va_chay_lai/Cau_hinh/Yeu_cau_moi_truong.txt",
+    "bytes": 57,
+    "sha256": "4ada8cfb20ef6565e8dc58b98e25f0df329a04ab312a1f19fb09c3973ce27e69"
+  },
+  {
+    "path": "06_Ma_nguon_va_chay_lai/chay_demo.py",
+    "bytes": 11981,
+    "sha256": "36f94dfaaec32ad9387c396ce32972a166292e974fe57f4bec833936bbb6f20e"
+  },
+  {
+    "path": "06_Ma_nguon_va_chay_lai/CHAY_TU_DONG.cmd",
+    "bytes": 119,
+    "sha256": "9bb42099148bc021db6f979a468e0274774f204bb46deb2b165d2530ad343ac1"
+  },
+  {
+    "path": "06_Ma_nguon_va_chay_lai/CHAY_TUONG_TAC.cmd",
+    "bytes": 159,
+    "sha256": "e5a4f798aa93b7e0d2e8778effc17b38c4dd95356457226b0904c8615130c011"
+  },
+  {
+    "path": "06_Ma_nguon_va_chay_lai/Cong_cu/do_gian_doan.py",
+    "bytes": 2107,
+    "sha256": "ddfb2db9ae36fd422c98969e9c49d99ae256b645d8442ed300cc437527817036"
+  },
+  {
+    "path": "06_Ma_nguon_va_chay_lai/Cong_cu/kiem_tra_ho_so.py",
+    "bytes": 2124,
+    "sha256": "4a7848d3d327002f9627cd9f55ee679b69dabbdda0bd0f84febe5f7deceddefc"
+  },
+  {
+    "path": "06_Ma_nguon_va_chay_lai/Cong_cu/so_sanh_du_lieu_http.py",
+    "bytes": 607,
+    "sha256": "09cde751ade1746a628200af16ac3d728689737e82045bcac8368e12d02ac9cf"
+  },
+  {
+    "path": "06_Ma_nguon_va_chay_lai/Cong_cu/thao_tac_di_chuyen.py",
+    "bytes": 5358,
+    "sha256": "a642907299fb758da7cfdf1728d5cdd11389fc8c2305bd06d8c143c3c7b06179"
+  },
+  {
+    "path": "06_Ma_nguon_va_chay_lai/Dich_vu/cong_truy_cap.py",
+    "bytes": 2217,
+    "sha256": "755ce7cacf614267d7d8293708dffbe3bb9f342a14f4cb52e81059ae6f1eeacf"
+  },
+  {
+    "path": "06_Ma_nguon_va_chay_lai/Dich_vu/may_chu_web.py",
+    "bytes": 2491,
+    "sha256": "1bd9828027c4ca3a410266a4dea4d98aec07b8c6e3df0922db714344234fe32f"
+  },
+  {
+    "path": "06_Ma_nguon_va_chay_lai/Hướng dẫn dựng và chạy demo.docx",
+    "bytes": 45731,
+    "sha256": "8183115bed798935ffc71bfc7a7c8aabbc20b91189b690bbc60f30519cc73d05"
+  },
+  {
+    "path": "06_Ma_nguon_va_chay_lai/Mẫu kiểm thử hai VM.csv",
+    "bytes": 159,
+    "sha256": "254c0c48116e9de5bdbd6f478849fa2af0f7ed3d03273b39d09573bb24099c90"
+  },
+  {
+    "path": "06_Ma_nguon_va_chay_lai/README.md",
+    "bytes": 1958,
+    "sha256": "b0b53deb06334c751c9d30cdc9fdb673ef1ed4ba432353d2e08f88a244d2b70c"
+  },
+  {
+    "path": "07 - Phiếu đóng góp/Mẫu bảng xác nhận đóng góp.csv",
+    "bytes": 248,
+    "sha256": "42a08e37647a2ca981eb2efa5945401c0c1cabba6f5bf6139e1c27fd6fa7fc0b"
+  },
+  {
+    "path": "07 - Phiếu đóng góp/Phiếu đóng góp 4 thành viên.docx",
+    "bytes": 40446,
+    "sha256": "f0b4b76210e1966e31e7281a78fc86d43b3353787bab38d4c80e87746fad093b"
+  },
+  {
+    "path": "08 - Tài liệu tham chiếu/Mẫu báo cáo cá nhân của học phần.docx",
+    "bytes": 35266,
+    "sha256": "59b3faeed72d747f092f5b56c3557cf29ef5e81e12e55a2fcb93d874e524ec52"
+  },
+  {
+    "path": "08 - Tài liệu tham chiếu/Phiếu giao đề của giảng viên.docx",
+    "bytes": 50936,
+    "sha256": "a56acd70937e8d6f14fd23597e540dfe98d63dc5043547136107fc8da070a57e"
+  },
+  {
+    "path": "08 - Tài liệu tham chiếu/Tài liệu tham khảo bối cảnh MPL.docx",
+    "bytes": 1728588,
+    "sha256": "8677285f5572be2f0c9326f06a2472808c77fa247904287819104cd063ac156b"
+  },
+  {
+    "path": "08 - Tài liệu tham chiếu/Đối chiếu yêu cầu đề 10.md",
+    "bytes": 2081,
+    "sha256": "491da0ea785c9d1403bdc5da98cb022e6fc27013660425953b16d1df1d4fb742"
+  }
+]
