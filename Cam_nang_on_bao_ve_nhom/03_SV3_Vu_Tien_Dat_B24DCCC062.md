@@ -15,7 +15,7 @@ Bất cứ lúc nào đọc báo cáo hay nghe thầy hỏi gặp chữ viết t
 ### Nhóm 1: Ký hiệu riêng của bài tập lớn Đề 10
 | Viết tắt | Nghĩa đầy đủ & giải thích dễ hiểu |
 |---|---|
-| **MPL** | **Công ty Logistics Minh Phát** (*Minh Phát Logistics*) — tên doanh nghiệp vận tải **giả định** để làm bối cảnh bài tập lớn (có trong mục 3.1 của [Tài liệu tham khảo bối cảnh MPL.docx](../Nộp%20giảng%20viên%20-%20Đề%2010%20MPL%20Logistics/08%20-%20Tài%20liệu%20tham%20chiếu/Tài%20liệu%20tham%20khảo%20bối%20cảnh%20MPL.docx)). |
+| **MPL** | **Công ty Logistics Minh Phát** (*Minh Phát Logistics*) — tên doanh nghiệp vận tải **giả định** để làm bối cảnh bài tập lớn (có trong mục 3.1 của [Tài liệu tham khảo bối cảnh MPL.docx](../Đề%2010%20MPL%20Logistics/08%20-%20Tài%20liệu%20tham%20chiếu/Tài%20liệu%20tham%20khảo%20bối%20cảnh%20MPL.docx)). |
 | **HN, HP, BN** | 3 kho hàng giả định của MPL tại **Hà Nội, Hải Phòng, Bắc Ninh** (tổng 80 nhân viên). |
 | **S1, S2, S3** | 3 dịch vụ (*Service 1, 2, 3*) tại trụ sở MPL: **S1** = Web công khai (chuyển lên Cloud), **S2** = Dữ liệu nghiệp vụ MySQL (giữ tại trụ sở), **S3** = Chia sẻ tập tin nội bộ SMB (giữ tại trụ sở). |
 | **SV1 – SV4** | 4 thành viên nhóm: **SV1** Đặng Thái An (khảo sát, chọn Cloud), **SV2** Phạm Minh Đức (dựng đích & Gateway), **SV3** **Vũ Tiến Đạt** (di chuyển & kiểm toàn vẹn dữ liệu), **SV4** Trần Thị Lan Anh (chi phí, kiểm thử & quay lui). |
@@ -88,19 +88,18 @@ Bất cứ lúc nào đọc báo cáo hay nghe thầy hỏi gặp chữ viết t
 
 ## 1. Bản Đồ Thư Mục `CUOIKI` & 2 Lưu Ý Quan Trọng Trước Khi Bảo Vệ
 
-Trong thư mục `c:\Users\LOQ\Documents\CNNT\CUOIKI` hiện có **3 thư mục chính** và **2 file nén `.zip`**. Hiểu rõ bản nào là bản thật để không mở nhầm khi lên bảng:
+Trong thư mục `c:\Users\LOQ\Documents\CNNT\CUOIKI` hiện có **3 thư mục gọn gàng**:
 
 | Thành phần trong `CUOIKI` | Vai trò thực tế | Trạng thái kiểm chứng |
 |---|---|---|
-| [Nộp giảng viên - Đề 10 MPL Logistics](../Nộp%20giảng%20viên%20-%20Đề%2010%20MPL%20Logistics) | **Bản nộp chính thức (mới nhất)**. Tên file Việt hóa rõ ràng (`chay_demo.py`, `thao_tac_di_chuyen.py`, `cong_truy_cap.py`, `may_chu_web.py`), đã điền đủ lớp `RIPT1304-20261-01`, MSSV Lan Anh `B24DCCC028`, có video trực tiếp 6 phút 56 giây. | **Đã xác nhận — Đã khôi phục đủ 4 file từ `.zip`, `kiem_tra_ho_so.py` báo `PASS` 112/112 file.** |
-| [Nộp giảng viên - Đề 10 MPL Logistics.zip](../Nộp%20giảng%20viên%20-%20Đề%2010%20MPL%20Logistics.zip) | **File nén nộp bài chính thức** (29,5 MB, 113 mục bên trong). | **Đã xác nhận — Đủ 112/112 file khớp SHA-256 ngay từ đầu.** |
-| [Bo_nop_De10_MPL](../Bo_nop_De10_MPL) + `.zip` | **Bản nháp cũ hơn** (tên file tiếng Anh: `demo.py`, `lab.py`, `gateway.py`, `service.py`; MSSV Lan Anh còn ghi tạm `B24DCCC0`). | **Đã xác nhận — `verify_submission.py` báo `PASS` 107 file**, nhưng chỉ để tham khảo, **không mở bản này khi bảo vệ**. |
+| [Đề 10 MPL Logistics](../Đề%2010%20MPL%20Logistics) | **Bản nộp chính thức (mới nhất)**. Tên file Việt hóa rõ ràng (`chay_demo.py`, `thao_tac_di_chuyen.py`, `cong_truy_cap.py`, `may_chu_web.py`), đã điền đủ lớp `RIPT1304-20261-01`, MSSV Lan Anh `B24DCCC028`, có video trực tiếp 6 phút 56 giây. | **Đã xác nhận — `kiem_tra_ho_so.py` báo `PASS` 112/112 file.** |
+| [Cam_nang_on_bao_ve_nhom](./) | Thư mục cẩm nang tự học và ôn bảo vệ cho cả 4 thành viên. | Đủ 5 file tài liệu ôn tập. |
 | [tai_lieu_goc](../tai_lieu_goc) | Phiếu giao đề của giảng viên, mẫu báo cáo cá nhân, tài liệu bối cảnh tham khảo V2. | Tài liệu đầu vào gốc. |
 
 > [!WARNING]
 > **2 ĐIỀU NHỎ CẦN BIẾT ĐỂ KHÔNG BỊ BẤT NGỜ KHI THẦY HỎI:**
-> 1. **Chữ ký & ngày ký trong file Word/Excel:** Mục 10 của [SV3 - Vũ Tiến Đạt.docx](../Nộp%20giảng%20viên%20-%20Đề%2010%20MPL%20Logistics/02%20-%20Báo%20cáo%20cá%20nhân/SV3%20-%20Vũ%20Tiến%20Đạt.docx) ghi `Ngày ..... tháng ..... năm 2026`, và [Phiếu đóng góp 4 thành viên.docx](../Nộp%20giảng%20viên%20-%20Đề%2010%20MPL%20Logistics/07%20-%20Phiếu%20đóng%20góp/Phiếu%20đóng%20góp%204%20thành%20viên.docx) / [Bảng xác nhận đóng góp.xlsx](../Nộp%20giảng%20viên%20-%20Đề%2010%20MPL%20Logistics/07%20-%20Phiếu%20đóng%20góp/Bảng%20xác%20nhận%20đóng%20góp.xlsx) ghi `Chờ Vũ Tiến Đạt ký xác nhận`. Nếu buổi bảo vệ thầy yêu cầu in ra ký tay thì anh chuẩn bị ký trước.
-> 2. **Tên hàm cũ sót lại trong Báo cáo nhóm:** Ở trang 11 mục `5.1.1` của [01 - Báo cáo nhóm đề 10.docx](../Nộp%20giảng%20viên%20-%20Đề%2010%20MPL%20Logistics/01%20-%20Báo%20cáo%20nhóm%20đề%2010.docx) có ghi chữ `lab.route`. Nếu thầy hỏi "`lab.route` nằm ở đâu?", trả lời bình tĩnh: *"Đó là hàm `route()` trong file `Cong_cu/thao_tac_di_chuyen.py` — tên file cũ ở bản nháp trước khi Việt hóa là `lab.py`."*
+> 1. **Chữ ký & ngày ký trong file Word/Excel:** Mục 10 của [SV3 - Vũ Tiến Đạt.docx](../Đề%2010%20MPL%20Logistics/02%20-%20Báo%20cáo%20cá%20nhân/SV3%20-%20Vũ%20Tiến%20Đạt.docx) ghi `Ngày ..... tháng ..... năm 2026`, và [Phiếu đóng góp 4 thành viên.docx](../Đề%2010%20MPL%20Logistics/07%20-%20Phiếu%20đóng%20góp/Phiếu%20đóng%20góp%204%20thành%20viên.docx) / [Bảng xác nhận đóng góp.xlsx](../Đề%2010%20MPL%20Logistics/07%20-%20Phiếu%20đóng%20góp/Bảng%20xác%20nhận%20đóng%20góp.xlsx) ghi `Chờ Vũ Tiến Đạt ký xác nhận`. Nếu buổi bảo vệ thầy yêu cầu in ra ký tay thì anh chuẩn bị ký trước.
+> 2. **Tên hàm cũ sót lại trong Báo cáo nhóm:** Ở trang 11 mục `5.1.1` của [01 - Báo cáo nhóm đề 10.docx](../Đề%2010%20MPL%20Logistics/01%20-%20Báo%20cáo%20nhóm%20đề%2010.docx) có ghi chữ `lab.route`. Nếu thầy hỏi "`lab.route` nằm ở đâu?", trả lời bình tĩnh: *"Đó là hàm `route()` trong file `Cong_cu/thao_tac_di_chuyen.py` — tên file cũ ở bản nháp trước khi Việt hóa là `lab.py`."*
 
 ---
 
@@ -190,7 +189,7 @@ Thầy có thể hỏi bất kỳ thành viên nào về kiến trúc chung. Dư
 - **Cấu hình Cloud thiết kế (chưa triển khai thật):** 1 VM (máy ảo) gồm **2 vCPU (lõi ảo), 4 GiB RAM, 80 GiB đĩa** (OS 20 + Nội dung 10 + Log tạm 10 + Dự phòng 40) + **20 GiB backup (sao lưu) độc lập**. Giả định dữ liệu Web 10 GiB, tăng `0,5 GiB/tháng` -> sau 12 tháng = `10 + 12 × 0,5 = 16 GiB`.
 
 ### 3.2. SV2 (Sinh viên 2) — Phạm Minh Đức (`B24DCCC071`): Môi trường Đích, Gateway & Health Gate
-- **2 file phụ trách:** [may_chu_web.py](../Nộp%20giảng%20viên%20-%20Đề%2010%20MPL%20Logistics/06_Ma_nguon_va_chay_lai/Dich_vu/may_chu_web.py) và [cong_truy_cap.py](../Nộp%20giảng%20viên%20-%20Đề%2010%20MPL%20Logistics/06_Ma_nguon_va_chay_lai/Dich_vu/cong_truy_cap.py).
+- **2 file phụ trách:** [may_chu_web.py](../Đề%2010%20MPL%20Logistics/06_Ma_nguon_va_chay_lai/Dich_vu/may_chu_web.py) và [cong_truy_cap.py](../Đề%2010%20MPL%20Logistics/06_Ma_nguon_va_chay_lai/Dich_vu/cong_truy_cap.py).
 - **Cơ chế cổng & nhận diện:** Gateway (cổng truy cập chung) nghe `127.0.0.1:18080`, Nguồn `18081`, Đích `18082`. Mỗi phản hồi đều gắn header (tiêu đề HTTP) **`X-MPL-Instance`** (`source` hoặc `target`) và `Cache-Control: no-store` (cấm trình duyệt lưu bộ nhớ đệm trang cũ để khi đổi máy chủ là thấy đổi ngay!).
 - **Độ an toàn tối thiểu trong lab:** Chỉ cho phép `GET` (đọc) đúng 5 đường dẫn (`/`, `/index.html`, `/health`, `/data/shipments.json`, `/files/readme.txt`), mọi `POST` (ghi) đều trả **HTTP 405 (Cấm ghi — Read Only)**, đường dẫn lạ trả **404 (Không tìm thấy)**.
 - **KT4 (Kiểm thử chặn đích rỗng — Health Gate):** Tiến trình/container đang chạy **chưa có nghĩa là dịch vụ sẵn sàng**. Đích rỗng không có `index.html` nên `/health` trả `503`, hàm `route()` từ chối chuyển, log ghi `unhealthy_target_cutover_rejected`.
@@ -213,10 +212,10 @@ Thầy có thể hỏi bất kỳ thành viên nào về kiến trúc chung. Dư
 
 | Hồ sơ / Video | Run ID (Mã lần chạy) | Môi trường | Gián đoạn quan sát | Cận trên | Ghi chú dùng ở đâu |
 |---|---|---|---|---|---|
-| [01_Docker_cua_bao_cao](../Nộp%20giảng%20viên%20-%20Đề%2010%20MPL%20Logistics/05_Minh_chung_kiem_thu/01_Docker_cua_bao_cao/summary.json) | `20261116T163608_953213Z` | 2 container Linux | **2,093 s** | **2,125 s** | **SỐ CHÍNH TRONG BÁO CÁO NHÓM & 4 BÁO CÁO CÁ NHÂN** |
-| [01 - Demo trực tiếp KT1-KT3.mp4](../Nộp%20giảng%20viên%20-%20Đề%2010%20MPL%20Logistics/04%20-%20Video%20demo/01%20-%20Demo%20trực%20tiếp%20KT1-KT3.mp4) | `20261118T173319_517108Z` | 2 container Linux | **2,188 s** | **2,266 s** | Số trên màn hình video quay trực tiếp 6p56s |
-| [02_Docker_cua_video_minh_hoa](../Nộp%20giảng%20viên%20-%20Đề%2010%20MPL%20Logistics/05_Minh_chung_kiem_thu/02_Docker_cua_video_minh_hoa/summary.json) | `20261116T170342_097580Z` | 2 container Linux | **2,140 s** | **2,156 s** | Lần chạy để chụp 6 ảnh demo & clip minh họa |
-| [03_Chay_cuc_bo](../Nộp%20giảng%20viên%20-%20Đề%2010%20MPL%20Logistics/05_Minh_chung_kiem_thu/03_Chay_cuc_bo/summary.json) | `20261116T163440_724371Z` | 2 tiến trình local (cục bộ) | **2,063 s** | **2,094 s** | Chạy không cần Docker để test nhanh |
+| [01_Docker_cua_bao_cao](../Đề%2010%20MPL%20Logistics/05_Minh_chung_kiem_thu/01_Docker_cua_bao_cao/summary.json) | `20261116T163608_953213Z` | 2 container Linux | **2,093 s** | **2,125 s** | **SỐ CHÍNH TRONG BÁO CÁO NHÓM & 4 BÁO CÁO CÁ NHÂN** |
+| [01 - Demo trực tiếp KT1-KT3.mp4](../Đề%2010%20MPL%20Logistics/04%20-%20Video%20demo/01%20-%20Demo%20trực%20tiếp%20KT1-KT3.mp4) | `20261118T173319_517108Z` | 2 container Linux | **2,188 s** | **2,266 s** | Số trên màn hình video quay trực tiếp 6p56s |
+| [02_Docker_cua_video_minh_hoa](../Đề%2010%20MPL%20Logistics/05_Minh_chung_kiem_thu/02_Docker_cua_video_minh_hoa/summary.json) | `20261116T170342_097580Z` | 2 container Linux | **2,140 s** | **2,156 s** | Lần chạy để chụp 6 ảnh demo & clip minh họa |
+| [03_Chay_cuc_bo](../Đề%2010%20MPL%20Logistics/05_Minh_chung_kiem_thu/03_Chay_cuc_bo/summary.json) | `20261116T163440_724371Z` | 2 tiến trình local (cục bộ) | **2,063 s** | **2,094 s** | Chạy không cần Docker để test nhanh |
 
 ---
 
@@ -231,14 +230,14 @@ flowchart LR
     SV3 -->|"Bàn giao transfer.zip, 2 manifest khớp và KT1/KT2 chuẩn gốc"| SV4["SV4 Trần Thị Lan Anh: Chạy KT3 quay lui, so KT3 với KT1, lập bảng kiểm"]
 ```
 
-- **3 mã công việc (`CV` = Công việc) trong [SV3 - Vũ Tiến Đạt.docx](../Nộp%20giảng%20viên%20-%20Đề%2010%20MPL%20Logistics/02%20-%20Báo%20cáo%20cá%20nhân/SV3%20-%20Vũ%20Tiến%20Đạt.docx):**
+- **3 mã công việc (`CV` = Công việc) trong [SV3 - Vũ Tiến Đạt.docx](../Đề%2010%20MPL%20Logistics/02%20-%20Báo%20cáo%20cá%20nhân/SV3%20-%20Vũ%20Tiến%20Đạt.docx):**
   - **CV01:** Tạo 200 vận đơn giả (`MPL-0001` đến `MPL-0200`) và ghi nhận chuẩn gốc (*baseline*) `source_manifest.json` (3 file, 27.882 byte).
   - **CV02:** Đóng gói (`transfer.zip`), chuyển và giải nén sang thư mục đích mới, kiểm tra an toàn đường dẫn và đối chiếu `target_manifest.json` khớp 100% `source_manifest.json`.
   - **CV03:** Đối chiếu dữ liệu phản hồi HTTP qua Gateway (`KT1_data.json == KT2_data.json == KT3_data.json` từng byte, đủ 200 ID — mã vận đơn duy nhất) và chạy ca âm **KT5** (sửa 1 mã SHA-256 trên bản sao manifest -> xác nhận phát hiện sai lệch).
 - **3 mã minh chứng (`MC` = Minh chứng) phải biết vị trí để mở trong 3 giây:**
-  - **MC01 (Mã nguồn):** [thao_tac_di_chuyen.py](../Nộp%20giảng%20viên%20-%20Đề%2010%20MPL%20Logistics/06_Ma_nguon_va_chay_lai/Cong_cu/thao_tac_di_chuyen.py) và [so_sanh_du_lieu_http.py](../Nộp%20giảng%20viên%20-%20Đề%2010%20MPL%20Logistics/06_Ma_nguon_va_chay_lai/Cong_cu/so_sanh_du_lieu_http.py).
-  - **MC02 (Archive — gói nén & Manifest — biên bản kiểm kê):** [transfer.zip](../Nộp%20giảng%20viên%20-%20Đề%2010%20MPL%20Logistics/05_Minh_chung_kiem_thu/01_Docker_cua_bao_cao/transfer.zip), [source_manifest.json](../Nộp%20giảng%20viên%20-%20Đề%2010%20MPL%20Logistics/05_Minh_chung_kiem_thu/01_Docker_cua_bao_cao/source_manifest.json), [target_manifest.json](../Nộp%20giảng%20viên%20-%20Đề%2010%20MPL%20Logistics/05_Minh_chung_kiem_thu/01_Docker_cua_bao_cao/target_manifest.json).
-  - **MC03 (Dữ liệu HTTP & ca âm KT5):** [KT1_data.json](../Nộp%20giảng%20viên%20-%20Đề%2010%20MPL%20Logistics/05_Minh_chung_kiem_thu/01_Docker_cua_bao_cao/KT1_data.json), [KT2_data.json](../Nộp%20giảng%20viên%20-%20Đề%2010%20MPL%20Logistics/05_Minh_chung_kiem_thu/01_Docker_cua_bao_cao/KT2_data.json), [KT3_data.json](../Nộp%20giảng%20viên%20-%20Đề%2010%20MPL%20Logistics/05_Minh_chung_kiem_thu/01_Docker_cua_bao_cao/KT3_data.json), [negative_manifest.json](../Nộp%20giảng%20viên%20-%20Đề%2010%20MPL%20Logistics/05_Minh_chung_kiem_thu/01_Docker_cua_bao_cao/negative_manifest.json).
+  - **MC01 (Mã nguồn):** [thao_tac_di_chuyen.py](../Đề%2010%20MPL%20Logistics/06_Ma_nguon_va_chay_lai/Cong_cu/thao_tac_di_chuyen.py) và [so_sanh_du_lieu_http.py](../Đề%2010%20MPL%20Logistics/06_Ma_nguon_va_chay_lai/Cong_cu/so_sanh_du_lieu_http.py).
+  - **MC02 (Archive — gói nén & Manifest — biên bản kiểm kê):** [transfer.zip](../Đề%2010%20MPL%20Logistics/05_Minh_chung_kiem_thu/01_Docker_cua_bao_cao/transfer.zip), [source_manifest.json](../Đề%2010%20MPL%20Logistics/05_Minh_chung_kiem_thu/01_Docker_cua_bao_cao/source_manifest.json), [target_manifest.json](../Đề%2010%20MPL%20Logistics/05_Minh_chung_kiem_thu/01_Docker_cua_bao_cao/target_manifest.json).
+  - **MC03 (Dữ liệu HTTP & ca âm KT5):** [KT1_data.json](../Đề%2010%20MPL%20Logistics/05_Minh_chung_kiem_thu/01_Docker_cua_bao_cao/KT1_data.json), [KT2_data.json](../Đề%2010%20MPL%20Logistics/05_Minh_chung_kiem_thu/01_Docker_cua_bao_cao/KT2_data.json), [KT3_data.json](../Đề%2010%20MPL%20Logistics/05_Minh_chung_kiem_thu/01_Docker_cua_bao_cao/KT3_data.json), [negative_manifest.json](../Đề%2010%20MPL%20Logistics/05_Minh_chung_kiem_thu/01_Docker_cua_bao_cao/negative_manifest.json).
 - **Con số vàng SV3 bắt buộc thuộc nằm lòng:**
   - **3 file nội dung**, tổng **27.882 byte**:
     1. `data/shipments.json`: **27.005 byte** — SHA-256 bắt đầu bằng `59ca45c6...` (chứa **200 vận đơn** từ `MPL-0001` đến `MPL-0200`).
@@ -251,7 +250,7 @@ flowchart LR
 
 ### 4.2. Mổ xẻ từng dòng code trong `thao_tac_di_chuyen.py` (86 dòng — File xương sống của Vũ Tiến Đạt)
 
-File [thao_tac_di_chuyen.py](../Nộp%20giảng%20viên%20-%20Đề%2010%20MPL%20Logistics/06_Ma_nguon_va_chay_lai/Cong_cu/thao_tac_di_chuyen.py) chỉ dùng **thư viện chuẩn của Python** (`argparse`, `hashlib`, `json`, `os`, `zipfile`, `pathlib`, `urllib.request`) — không cài thêm bất kỳ gói ngoài nào. Nó gồm **6 hàm lõi** + **bộ lệnh dòng lệnh (`main`)**:
+File [thao_tac_di_chuyen.py](../Đề%2010%20MPL%20Logistics/06_Ma_nguon_va_chay_lai/Cong_cu/thao_tac_di_chuyen.py) chỉ dùng **thư viện chuẩn của Python** (`argparse`, `hashlib`, `json`, `os`, `zipfile`, `pathlib`, `urllib.request`) — không cài thêm bất kỳ gói ngoài nào. Nó gồm **6 hàm lõi** + **bộ lệnh dòng lệnh (`main`)**:
 
 #### Hàm 1: `write_json(path, value)` (Dòng 6–10) — Ghi file nguyên tử (*Atomic Write*)
 ```python
@@ -353,7 +352,7 @@ Hỗ trợ 7 lệnh con để chạy tay hoặc để `chay_demo.py` gọi: `see
 
 ### 4.3. Mổ xẻ từng dòng code trong `so_sanh_du_lieu_http.py` (10 dòng — File thứ 2 của Vũ Tiến Đạt)
 
-File [so_sanh_du_lieu_http.py](../Nộp%20giảng%20viên%20-%20Đề%2010%20MPL%20Logistics/06_Ma_nguon_va_chay_lai/Cong_cu/so_sanh_du_lieu_http.py):
+File [so_sanh_du_lieu_http.py](../Đề%2010%20MPL%20Logistics/06_Ma_nguon_va_chay_lai/Cong_cu/so_sanh_du_lieu_http.py):
 ```python
 x=Path(a.left).read_bytes(); y=Path(a.right).read_bytes()
 lx=json.loads(x); ly=json.loads(y)
@@ -371,18 +370,18 @@ print('PASS: 200 unique IDs; exact bytes and SHA256 match', hashlib.sha256(x).he
 
 ### 4.4. Hiểu nhanh 2 file dịch vụ liên quan (đặc biệt `cong_truy_cap.py`)
 
-1. **[cong_truy_cap.py](../Nộp%20giảng%20viên%20-%20Đề%2010%20MPL%20Logistics/06_Ma_nguon_va_chay_lai/Dich_vu/cong_truy_cap.py) (37 dòng — Gateway / Reverse Proxy — Cổng truy cập chung):**
+1. **[cong_truy_cap.py](../Đề%2010%20MPL%20Logistics/06_Ma_nguon_va_chay_lai/Dich_vu/cong_truy_cap.py) (37 dòng — Gateway / Reverse Proxy — Cổng truy cập chung):**
    - Mỗi lần nhận `GET` (yêu cầu đọc), nó mở `route.json` đọc địa chỉ `backend` (máy phục vụ) mới nhất (nên khi đổi `route.json`, không cần khởi động lại Gateway!).
    - Chỉ cho phép 5 đường dẫn cố định (`['/', '/index.html', '/health', '/data/shipments.json', '/files/readme.txt']`); ngoài danh sách này trả **404 (Không tìm thấy)**.
    - Chuyển tiếp yêu cầu tới `backend` với `timeout=1` (chờ tối đa 1 giây), bắt cả trường hợp backend trả lỗi HTTP (`urllib.error.HTTPError` như `503`) để giữ nguyên mã `503` và tiêu đề `X-MPL-Instance` chuyển về cho người dùng.
    - Nếu không kết nối được backend (ví dụ container bị tắt hẳn), khối `except Exception` trả **HTTP 502 (Bad Gateway)** (`{"error":"backend unavailable"}`).
    - Mọi yêu cầu `POST` (gửi/ghi) đều bị chặn bằng **HTTP 405 (Read Only — chỉ đọc)**.
-2. **[may_chu_web.py](../Nộp%20giảng%20viên%20-%20Đề%2010%20MPL%20Logistics/06_Ma_nguon_va_chay_lai/Dich_vu/may_chu_web.py) (46 dòng — Web Server nguồn & đích):**
+2. **[may_chu_web.py](../Đề%2010%20MPL%20Logistics/06_Ma_nguon_va_chay_lai/Dich_vu/may_chu_web.py) (46 dòng — Web Server nguồn & đích):**
    - Kiểm tra 2 điều kiện lỗi theo thứ tự ưu tiên trên mọi yêu cầu `GET`:
      1. Nếu thấy file cờ `content.fault` ở thư mục cha -> lập tức trả **HTTP 503** (`simulated target failure` — giả lập đích lỗi), **không xóa dữ liệu**.
      2. Nếu chưa thấy `content/index.html` -> trả **HTTP 503** (`content not deployed` — chưa có nội dung) — đây là cơ chế giúp **KT4** chặn đích rỗng!
    - Nếu cả 2 ổn: `/health` trả `HTTP 200` + `{"status":"ok","instance":...}`; 3 URL dữ liệu đọc từ ổ đĩa và trả kèm header `X-MPL-Instance` + `Cache-Control: no-store`.
-3. **Chi tiết hay trong [chay_demo.py](../Nộp%20giảng%20viên%20-%20Đề%2010%20MPL%20Logistics/06_Ma_nguon_va_chay_lai/chay_demo.py) (dòng 53–57):**
+3. **Chi tiết hay trong [chay_demo.py](../Đề%2010%20MPL%20Logistics/06_Ma_nguon_va_chay_lai/chay_demo.py) (dòng 53–57):**
    - Khi chạy `--engine docker`, container gắn thư mục dữ liệu bằng `-v <run/name>:/data:ro` (`:ro` = chỉ đọc). Chính máy host Windows thực hiện giải nén `unpack` vào `run/target/content` và đặt cờ `run/target/content.fault`, còn tiến trình Python bên trong container chỉ có quyền **đọc** qua volume mount đó — vừa đúng nguyên lý tối thiểu hóa quyền (*Least Privilege*), vừa giúp container nhìn thấy dữ liệu mới ngay lập tức mà không cần khởi động lại container!
 
 ---
@@ -390,9 +389,9 @@ print('PASS: 200 unique IDs; exact bytes and SHA256 match', hashlib.sha256(x).he
 ## 5. Kịch Bản Thao Tác Trực Tiếp (Live Demo) Khi Bảo Vệ Phần SV3
 
 > [!TIP]
-> Theo rubric (thang điểm) trong [Phiếu giao đề của giảng viên.docx](../Nộp%20giảng%20viên%20-%20Đề%2010%20MPL%20Logistics/08%20-%20Tài%20liệu%20tham%20chiếu/Phiếu%20giao%20đề%20của%20giảng%20viên.docx), phần **Cá nhân** chiếm **50/100 điểm** (`15đ` sản phẩm có bằng chứng + `15đ` giải thích & thao tác trực tiếp + `20đ` vấn đáp). Thao tác trực tiếp mượt mà là cách ăn chắc `15đ` nhanh nhất!
+> Theo rubric (thang điểm) trong [Phiếu giao đề của giảng viên.docx](../Đề%2010%20MPL%20Logistics/08%20-%20Tài%20liệu%20tham%20chiếu/Phiếu%20giao%20đề%20của%20giảng%20viên.docx), phần **Cá nhân** chiếm **50/100 điểm** (`15đ` sản phẩm có bằng chứng + `15đ` giải thích & thao tác trực tiếp + `20đ` vấn đáp). Thao tác trực tiếp mượt mà là cách ăn chắc `15đ` nhanh nhất!
 
-Mở PowerShell tại thư mục `c:\Users\LOQ\Documents\CNNT\CUOIKI\Nộp giảng viên - Đề 10 MPL Logistics` và thực hiện lần lượt **4 thao tác an toàn** (tuyệt đối không sửa file minh chứng gốc, chỉ thao tác vào thư mục tạm `$env:TEMP\demo_sv3`):
+Mở PowerShell tại thư mục `c:\Users\LOQ\Documents\CNNT\CUOIKI\Đề 10 MPL Logistics` và thực hiện lần lượt **4 thao tác an toàn** (tuyệt đối không sửa file minh chứng gốc, chỉ thao tác vào thư mục tạm `$env:TEMP\demo_sv3`):
 
 ### Thao tác 1: Chứng minh 2 manifest (biên bản kiểm kê) nguồn & đích khớp 100% (KT1 → KT2)
 ```powershell
@@ -434,7 +433,7 @@ python 06_Ma_nguon_va_chay_lai/Cong_cu/thao_tac_di_chuyen.py unpack --archive "$
 
 ### Nếu thầy yêu cầu chạy nguyên demo tương tác của cả nhóm:
 ```powershell
-cd "c:\Users\LOQ\Documents\CNNT\CUOIKI\Nộp giảng viên - Đề 10 MPL Logistics\06_Ma_nguon_va_chay_lai"
+cd "c:\Users\LOQ\Documents\CNNT\CUOIKI\Đề 10 MPL Logistics\06_Ma_nguon_va_chay_lai"
 python chay_demo.py --interactive
 # Hoặc nếu đã mở Docker Desktop và đã tải sẵn image python:3.12-slim:
 python chay_demo.py --engine docker --interactive
@@ -518,7 +517,7 @@ Mở trình duyệt vào đúng 1 địa chỉ `http://127.0.0.1:18080`, rồi b
 
 ## 7. Checklist 60 Giây Trước Khi Bước Vào Phòng Bảo Vệ
 
-- [x] Đã khôi phục đủ 4 file từ [Nộp giảng viên - Đề 10 MPL Logistics.zip](../Nộp%20giảng%20viên%20-%20Đề%2010%20MPL%20Logistics.zip) và kiểm tra `python 06_Ma_nguon_va_chay_lai/Cong_cu/kiem_tra_ho_so.py` -> **`PASS 112/112`**!
+- [x] Thư mục [Đề 10 MPL Logistics](../Đề%2010%20MPL%20Logistics) đã đủ 112/112 file, chạy `python 06_Ma_nguon_va_chay_lai/Cong_cu/kiem_tra_ho_so.py` -> **`PASS 112/112`**!
 - [ ] Mở sẵn 3 tab trong trình soạn thảo/VS Code: `thao_tac_di_chuyen.py`, `so_sanh_du_lieu_http.py`, và `source_manifest.json`.
 - [ ] Mở sẵn 1 cửa sổ PowerShell trỏ đúng thư mục gốc hồ sơ và thử chạy trước 4 lệnh thao tác ở Mục 5.
 - [ ] Ghi nhớ 5 con số ruột của SV3 & nhóm: **200 vận đơn** — **3 file** — **27.882 byte** (`27.005 + 75 + 802`) — **3.100.625 VND/tháng** (năm đầu **38.407.500 VND**) — **2,093 giây** (báo cáo) / **2,188 giây** (video trực tiếp).
@@ -551,7 +550,7 @@ Mở trình duyệt vào đúng 1 địa chỉ `http://127.0.0.1:18080`, rồi b
 >   4. **Giới hạn tốc độ (*Rate Limiting*) / WAF (tường lửa ứng dụng):** Chặn lưu lượng bất thường hoặc tấn công DDoS (làm ngập truy cập).
 
 #### Câu thực chiến 3: "Ô 'Nguồn Web cũ' trên sơ đồ sau chuyển đổi là như nào kia? Để làm gì, bao giờ tắt?"
-> *(Chỉ vào ô góc dưới bên phải trong [02 - Kiến trúc sau chuyển đổi.png](../Nộp%20giảng%20viên%20-%20Đề%2010%20MPL%20Logistics/03%20-%20Thiết%20kế%20và%20dự%20toán/02%20-%20Kiến%20trúc%20sau%20chuyển%20đổi.png))*
+> *(Chỉ vào ô góc dưới bên phải trong [02 - Kiến trúc sau chuyển đổi.png](../Đề%2010%20MPL%20Logistics/03%20-%20Thiết%20kế%20và%20dự%20toán/02%20-%20Kiến%20trúc%20sau%20chuyển%20đổi.png))*
 > **Đáp án chuẩn:**
 > - **Nó là gì:** Chính là máy chủ Web S1 cũ tại trụ sở trước khi chuyển lên Cloud.
 > - **Để làm gì:** Giữ chạy song song trong **giai đoạn theo dõi sau chuyển đổi (kỳ quay lui)** để nếu VM Cloud Đích gặp lỗi (như kịch bản **KT3** trả HTTP 503), ta có thể chuyển hướng truy cập quay về nguồn cũ ngay mà không bị đứt dịch vụ kéo dài.

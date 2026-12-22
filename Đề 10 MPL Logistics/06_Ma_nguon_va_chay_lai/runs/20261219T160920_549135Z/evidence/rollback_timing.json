@@ -1,0 +1,10 @@
+{
+  "last_success_before_fault_utc": "2026-12-19T16:40:02.855+00:00",
+  "first_failure_utc": "2026-12-19T16:40:02.912+00:00",
+  "first_success_after_rollback_utc": "2026-12-19T16:40:04.985+00:00",
+  "observed_outage_seconds": 2.0732,
+  "upper_bound_seconds": 2.1305,
+  "probe_interval_seconds": 0.1,
+  "intentional_fault_hold_seconds": 2,
+  "clock": "monotonic duration; UTC wall time for evidence"
+}

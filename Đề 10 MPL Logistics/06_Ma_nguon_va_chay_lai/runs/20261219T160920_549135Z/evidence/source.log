@@ -1,0 +1,8 @@
+{"instance": "source", "root": "/data/content", "host": "0.0.0.0", "port": 8080}
+2026-12-19T16:09:22.240964+00:00 source "GET /health HTTP/1.1" 200 -
+2026-12-19T16:09:22.253406+00:00 source "GET /health HTTP/1.1" 200 -
+2026-12-19T16:09:22.846749+00:00 source "GET /health HTTP/1.1" 200 -
+2026-12-19T16:09:22.917497+00:00 source "GET /data/shipments.json HTTP/1.1" 200 -
+2026-12-19T16:40:04.935672+00:00 source "GET /health HTTP/1.1" 200 -
+2026-12-19T16:40:04.966750+00:00 source "GET /health HTTP/1.1" 200 -
+2026-12-19T16:40:04.978104+00:00 source "GET /data/shipments.json HTTP/1.1" 200 -

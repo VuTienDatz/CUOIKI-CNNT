@@ -1,0 +1,25 @@
+{"instance": "target", "root": "C:\\Users\\LOQ\\Documents\\CNNT\\CUOIKI\\\u0110\u1ec1 10 MPL Logistics\\06_Ma_nguon_va_chay_lai\\runs\\20261219T155434_531498Z\\target\\content", "host": "127.0.0.1", "port": 18082}
+2026-12-19T15:54:35.852786+00:00 target "GET /health HTTP/1.1" 503 -
+2026-12-19T15:54:35.906726+00:00 target "GET /health HTTP/1.1" 200 -
+2026-12-19T15:54:35.936649+00:00 target "GET /health HTTP/1.1" 200 -
+2026-12-19T15:54:35.952567+00:00 target "GET /health HTTP/1.1" 200 -
+2026-12-19T15:54:36.015476+00:00 target "GET /data/shipments.json HTTP/1.1" 200 -
+2026-12-19T15:54:36.024302+00:00 target "GET /health HTTP/1.1" 200 -
+2026-12-19T15:54:36.032234+00:00 target "GET /health HTTP/1.1" 503 -
+2026-12-19T15:54:36.074509+00:00 target "GET /health HTTP/1.1" 503 -
+2026-12-19T15:54:36.181179+00:00 target "GET /health HTTP/1.1" 503 -
+2026-12-19T15:54:36.284754+00:00 target "GET /health HTTP/1.1" 503 -
+2026-12-19T15:54:36.388413+00:00 target "GET /health HTTP/1.1" 503 -
+2026-12-19T15:54:36.522741+00:00 target "GET /health HTTP/1.1" 503 -
+2026-12-19T15:54:36.647618+00:00 target "GET /health HTTP/1.1" 503 -
+2026-12-19T15:54:36.770338+00:00 target "GET /health HTTP/1.1" 503 -
+2026-12-19T15:54:36.873524+00:00 target "GET /health HTTP/1.1" 503 -
+2026-12-19T15:54:36.988803+00:00 target "GET /health HTTP/1.1" 503 -
+2026-12-19T15:54:37.112815+00:00 target "GET /health HTTP/1.1" 503 -
+2026-12-19T15:54:37.236410+00:00 target "GET /health HTTP/1.1" 503 -
+2026-12-19T15:54:37.361519+00:00 target "GET /health HTTP/1.1" 503 -
+2026-12-19T15:54:37.465300+00:00 target "GET /health HTTP/1.1" 503 -
+2026-12-19T15:54:37.594465+00:00 target "GET /health HTTP/1.1" 503 -
+2026-12-19T15:54:37.734074+00:00 target "GET /health HTTP/1.1" 503 -
+2026-12-19T15:54:37.841043+00:00 target "GET /health HTTP/1.1" 503 -
+2026-12-19T15:54:37.947874+00:00 target "GET /health HTTP/1.1" 503 -

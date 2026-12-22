@@ -1,0 +1,17 @@
+{"instance": "source", "root": "C:\\Users\\LOQ\\Documents\\CNNT\\CUOIKI\\\u0110\u1ec1 10 MPL Logistics\\06_Ma_nguon_va_chay_lai\\runs\\20261219T154319_272365Z\\source\\content", "host": "127.0.0.1", "port": 18081}
+2026-12-19T15:43:20.193000+00:00 source "GET /health HTTP/1.1" 200 -
+2026-12-19T15:43:20.224033+00:00 source "GET /health HTTP/1.1" 200 -
+2026-12-19T15:43:20.760933+00:00 source "GET /health HTTP/1.1" 200 -
+2026-12-19T15:43:20.853088+00:00 source "GET /data/shipments.json HTTP/1.1" 200 -
+2026-12-19T15:43:38.230526+00:00 source "GET / HTTP/1.1" 200 -
+2026-12-19T15:43:38.326446+00:00 source "GET /health HTTP/1.1" 200 -
+2026-12-19T15:43:45.686287+00:00 source "GET /health HTTP/1.1" 200 -
+2026-12-19T15:43:45.807990+00:00 source "GET /favicon.ico HTTP/1.1" 404 -
+2026-12-19T15:47:11.456854+00:00 source "GET /health HTTP/1.1" 200 -
+2026-12-19T15:47:11.480884+00:00 source "GET /health HTTP/1.1" 200 -
+2026-12-19T15:47:11.486514+00:00 source "GET /data/shipments.json HTTP/1.1" 200 -
+2026-12-19T15:47:32.663432+00:00 source "GET / HTTP/1.1" 200 -
+2026-12-19T15:47:32.709955+00:00 source "GET /health HTTP/1.1" 200 -
+2026-12-19T15:47:59.100219+00:00 source "GET /data/shipments.json HTTP/1.1" 200 -
+2026-12-19T15:48:01.159739+00:00 source "GET / HTTP/1.1" 200 -
+2026-12-19T15:48:01.204152+00:00 source "GET /health HTTP/1.1" 200 -

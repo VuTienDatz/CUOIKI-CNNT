@@ -1,7 +1,7 @@
 # 02 — Cẩm Nang Bảo Vệ Riêng Cho SV2: Phạm Minh Đức (`B24DCCC071`)
 
 > **Vai trò:** **SV2 (Sinh viên 2) — Chuẩn bị môi trường đích, cấu hình Gateway (cổng truy cập), cổng mạng và Health Gate (cổng kiểm tra sức khỏe)**  
-> **Báo cáo cá nhân:** [SV2 - Phạm Minh Đức.docx](../Nộp%20giảng%20viên%20-%20Đề%2010%20MPL%20Logistics/02%20-%20Báo%20cáo%20cá%20nhân/SV2%20-%20Phạm%20Minh%20Đức.docx)  
+> **Báo cáo cá nhân:** [SV2 - Phạm Minh Đức.docx](../Đề%2010%20MPL%20Logistics/02%20-%20Báo%20cáo%20cá%20nhân/SV2%20-%20Phạm%20Minh%20Đức.docx)  
 > **Đọc kèm tài liệu chung cả nhóm:** [00_Huong_dan_chung_va_Bo_de_thuc_chien.md](./00_Huong_dan_chung_va_Bo_de_thuc_chien.md) *(có bảng giải nghĩa toàn bộ chữ viết tắt và 7 câu thầy vừa hỏi nhóm cùng đề!)*
 
 ---
@@ -10,9 +10,9 @@
 
 | Mã | Nội dung chính | Sản phẩm / Minh chứng phải mở được trong 3 giây |
 |---|---|---|
-| **CV01** | Dựng 2 môi trường Web cô lập với tên định danh riêng (`source` và `target`). | **MC01 & MC02:** [may_chu_web.py](../Nộp%20giảng%20viên%20-%20Đề%2010%20MPL%20Logistics/06_Ma_nguon_va_chay_lai/Dich_vu/may_chu_web.py), [container_inspect.json](../Nộp%20giảng%20viên%20-%20Đề%2010%20MPL%20Logistics/05_Minh_chung_kiem_thu/01_Docker_cua_bao_cao/container_inspect.json). |
-| **CV02** | Cấu hình Gateway (cổng truy cập ổn định `18080`), cổng dịch vụ (`18081`/`18082`) và cơ chế chuyển hướng bằng `route.json`. | **MC01 & MC03:** [cong_truy_cap.py](../Nộp%20giảng%20viên%20-%20Đề%2010%20MPL%20Logistics/06_Ma_nguon_va_chay_lai/Dich_vu/cong_truy_cap.py), thư mục [Cau_hinh](../Nộp%20giảng%20viên%20-%20Đề%2010%20MPL%20Logistics/06_Ma_nguon_va_chay_lai/Cau_hinh), [cutover_route.json](../Nộp%20giảng%20viên%20-%20Đề%2010%20MPL%20Logistics/05_Minh_chung_kiem_thu/01_Docker_cua_bao_cao/cutover_route.json), [KT2_http.json](../Nộp%20giảng%20viên%20-%20Đề%2010%20MPL%20Logistics/05_Minh_chung_kiem_thu/01_Docker_cua_bao_cao/KT2_http.json). |
-| **CV03** | Kiểm tra sức khỏe đích trước khi chuyển hướng (**Health Gate**) và chặn đích rỗng (**KT4**). | **MC03:** [events.jsonl](../Nộp%20giảng%20viên%20-%20Đề%2010%20MPL%20Logistics/05_Minh_chung_kiem_thu/01_Docker_cua_bao_cao/events.jsonl) (dòng `unhealthy_target_cutover_rejected`), hàm `route()` trong [thao_tac_di_chuyen.py](../Nộp%20giảng%20viên%20-%20Đề%2010%20MPL%20Logistics/06_Ma_nguon_va_chay_lai/Cong_cu/thao_tac_di_chuyen.py). |
+| **CV01** | Dựng 2 môi trường Web cô lập với tên định danh riêng (`source` và `target`). | **MC01 & MC02:** [may_chu_web.py](../Đề%2010%20MPL%20Logistics/06_Ma_nguon_va_chay_lai/Dich_vu/may_chu_web.py), [container_inspect.json](../Đề%2010%20MPL%20Logistics/05_Minh_chung_kiem_thu/01_Docker_cua_bao_cao/container_inspect.json). |
+| **CV02** | Cấu hình Gateway (cổng truy cập ổn định `18080`), cổng dịch vụ (`18081`/`18082`) và cơ chế chuyển hướng bằng `route.json`. | **MC01 & MC03:** [cong_truy_cap.py](../Đề%2010%20MPL%20Logistics/06_Ma_nguon_va_chay_lai/Dich_vu/cong_truy_cap.py), thư mục [Cau_hinh](../Đề%2010%20MPL%20Logistics/06_Ma_nguon_va_chay_lai/Cau_hinh), [cutover_route.json](../Đề%2010%20MPL%20Logistics/05_Minh_chung_kiem_thu/01_Docker_cua_bao_cao/cutover_route.json), [KT2_http.json](../Đề%2010%20MPL%20Logistics/05_Minh_chung_kiem_thu/01_Docker_cua_bao_cao/KT2_http.json). |
+| **CV03** | Kiểm tra sức khỏe đích trước khi chuyển hướng (**Health Gate**) và chặn đích rỗng (**KT4**). | **MC03:** [events.jsonl](../Đề%2010%20MPL%20Logistics/05_Minh_chung_kiem_thu/01_Docker_cua_bao_cao/events.jsonl) (dòng `unhealthy_target_cutover_rejected`), hàm `route()` trong [thao_tac_di_chuyen.py](../Đề%2010%20MPL%20Logistics/06_Ma_nguon_va_chay_lai/Cong_cu/thao_tac_di_chuyen.py). |
 
 - **Liên kết với cả nhóm:** Nhận bảng IP/cổng/quyền từ **SV1** -> dựng 2 môi trường nguồn/đích và Gateway `18080` -> bàn giao endpoint cho **SV3** chuyển dữ liệu -> phối hợp **SV4** đổi route lúc diễn tập quay lui **KT3**.
 - **Mốc kiểm chứng gắn với SV2 trong run báo cáo (`20261116T163608_953213Z`):** **KT4 từ chối đích rỗng lúc `16:36:11.527 UTC`**; **KT2 chuyển hướng sang `target` (cổng `18082`) đạt lúc `16:36:11.668 UTC`**.
@@ -34,7 +34,7 @@
 ---
 
 ### 2.2. Mổ xẻ `may_chu_web.py` (46 dòng — Máy chủ Web Nguồn & Đích)
-File [may_chu_web.py](../Nộp%20giảng%20viên%20-%20Đề%2010%20MPL%20Logistics/06_Ma_nguon_va_chay_lai/Dich_vu/may_chu_web.py) dùng `ThreadingHTTPServer` (xử lý đa luồng, thư viện chuẩn Python — chỉ để học tập, **không đưa thẳng lên Internet thật**):
+File [may_chu_web.py](../Đề%2010%20MPL%20Logistics/06_Ma_nguon_va_chay_lai/Dich_vu/may_chu_web.py) dùng `ThreadingHTTPServer` (xử lý đa luồng, thư viện chuẩn Python — chỉ để học tập, **không đưa thẳng lên Internet thật**):
 
 1. **4 tham số khởi chạy:** `--root` (thư mục chứa file Web), `--instance` (tên `source` hoặc `target`), `--host` (`127.0.0.1` khi chạy local, `0.0.0.0` khi chạy trong container/VM để nhận kết nối ngoài loopback), `--port` (`8080` trong container).
 2. **Hàm `reply(code, body, kind)` — gắn 2 header cực quan trọng:**
@@ -50,7 +50,7 @@ File [may_chu_web.py](../Nộp%20giảng%20viên%20-%20Đề%2010%20MPL%20Logist
 ---
 
 ### 2.3. Mổ xẻ `cong_truy_cap.py` (37 dòng — Gateway / Reverse Proxy)
-File [cong_truy_cap.py](../Nộp%20giảng%20viên%20-%20Đề%2010%20MPL%20Logistics/06_Ma_nguon_va_chay_lai/Dich_vu/cong_truy_cap.py) đóng vai trò **cô lễ tân ở sảnh `18080`**:
+File [cong_truy_cap.py](../Đề%2010%20MPL%20Logistics/06_Ma_nguon_va_chay_lai/Dich_vu/cong_truy_cap.py) đóng vai trò **cô lễ tân ở sảnh `18080`**:
 
 1. **Đọc `route.json` động trên từng yêu cầu `GET`:**
    ```python
@@ -68,7 +68,7 @@ File [cong_truy_cap.py](../Nộp%20giảng%20viên%20-%20Đề%2010%20MPL%20Logi
 
 ### 2.4. Mổ xẻ cơ chế Health Gate (`route()`) & Cô lập Docker
 
-- **Hàm `route(path, backend)`** trong [thao_tac_di_chuyen.py](../Nộp%20giảng%20viên%20-%20Đề%2010%20MPL%20Logistics/06_Ma_nguon_va_chay_lai/Cong_cu/thao_tac_di_chuyen.py) (dòng 51–56 — *lưu ý: trang 11 báo cáo nhóm còn chữ cũ `lab.route`, chính là hàm này!*):
+- **Hàm `route(path, backend)`** trong [thao_tac_di_chuyen.py](../Đề%2010%20MPL%20Logistics/06_Ma_nguon_va_chay_lai/Cong_cu/thao_tac_di_chuyen.py) (dòng 51–56 — *lưu ý: trang 11 báo cáo nhóm còn chữ cũ `lab.route`, chính là hàm này!*):
   1. Bắt buộc gọi `backend + '/health'` (`timeout=2`).
   2. Chỉ khi nhận đúng `HTTP 200` **và** JSON có `status == 'ok'` mới gọi `write_json(path, {'backend': ...})`.
   3. `write_json` ghi ra file tạm `.tmp` rồi gọi **`os.replace(tmp, path)`** (thao tác nguyên tử — *atomic write*) để Gateway không bao giờ đọc trúng file `route.json` đang ghi dở gây lỗi **502**.
@@ -82,8 +82,8 @@ File [cong_truy_cap.py](../Nộp%20giảng%20viên%20-%20Đề%2010%20MPL%20Logi
 ## 3. Kịch Bản Thao Tác Trực Tiếp Của SV2 Khi Bảo Vệ
 
 ### Thao tác 1: Mở bằng chứng chứng minh 2 container riêng & KT4 chặn đích rỗng
-- Mở [container_inspect.json](../Nộp%20giảng%20viên%20-%20Đề%2010%20MPL%20Logistics/05_Minh_chung_kiem_thu/01_Docker_cua_bao_cao/container_inspect.json): chỉ rõ 2 container riêng (`...-source` gắn `18081->8080` và `...-target` gắn `18082->8080`), mount `:ro`.
-- Mở [events.jsonl](../Nộp%20giảng%20viên%20-%20Đề%2010%20MPL%20Logistics/05_Minh_chung_kiem_thu/01_Docker_cua_bao_cao/events.jsonl) và [cutover_route.json](../Nộp%20giảng%20viên%20-%20Đề%2010%20MPL%20Logistics/05_Minh_chung_kiem_thu/01_Docker_cua_bao_cao/cutover_route.json): chỉ dòng `unhealthy_target_cutover_rejected` (route vẫn giữ `18081`) lúc `16:36:11.527 UTC`, và sau KT2 `cutover_route.json` đổi sang `http://127.0.0.1:18082`.
+- Mở [container_inspect.json](../Đề%2010%20MPL%20Logistics/05_Minh_chung_kiem_thu/01_Docker_cua_bao_cao/container_inspect.json): chỉ rõ 2 container riêng (`...-source` gắn `18081->8080` và `...-target` gắn `18082->8080`), mount `:ro`.
+- Mở [events.jsonl](../Đề%2010%20MPL%20Logistics/05_Minh_chung_kiem_thu/01_Docker_cua_bao_cao/events.jsonl) và [cutover_route.json](../Đề%2010%20MPL%20Logistics/05_Minh_chung_kiem_thu/01_Docker_cua_bao_cao/cutover_route.json): chỉ dòng `unhealthy_target_cutover_rejected` (route vẫn giữ `18081`) lúc `16:36:11.527 UTC`, và sau KT2 `cutover_route.json` đổi sang `http://127.0.0.1:18082`.
 
 ### Thao tác 2: Trình diễn trực tiếp Health Gate & cùng 1 URL đổi backend (khi chạy `chay_demo.py --interactive`)
 ```powershell

@@ -1,7 +1,7 @@
 # 01 — Cẩm Nang Bảo Vệ Riêng Cho SV1: Đặng Thái An (`B24DCCC002`)
 
 > **Vai trò:** **SV1 (Sinh viên 1) — Khảo sát hiện trạng, lựa chọn mô hình Cloud IaaS và chốt phạm vi thiết kế**  
-> **Báo cáo cá nhân:** [SV1 - Đặng Thái An.docx](../Nộp%20giảng%20viên%20-%20Đề%2010%20MPL%20Logistics/02%20-%20Báo%20cáo%20cá%20nhân/SV1%20-%20Đặng%20Thái%20An.docx)  
+> **Báo cáo cá nhân:** [SV1 - Đặng Thái An.docx](../Đề%2010%20MPL%20Logistics/02%20-%20Báo%20cáo%20cá%20nhân/SV1%20-%20Đặng%20Thái%20An.docx)  
 > **Đọc kèm tài liệu chung cả nhóm:** [00_Huong_dan_chung_va_Bo_de_thuc_chien.md](./00_Huong_dan_chung_va_Bo_de_thuc_chien.md) *(có đủ bảng giải nghĩa mọi chữ viết tắt và 7 câu thầy vừa hỏi nhóm cùng đề!)*
 
 ---
@@ -10,9 +10,9 @@
 
 | Mã | Nội dung chính | Sản phẩm / Minh chứng phải mở được trong 3 giây |
 |---|---|---|
-| **CV01** | Kiểm kê 3 dịch vụ **S1** (Web công khai), **S2** (Dữ liệu nghiệp vụ MySQL), **S3** (Chia sẻ tập tin nội bộ SMB) và mô tả mối phụ thuộc. | **MC01:** [01 - Hiện trạng MPL.png](../Nộp%20giảng%20viên%20-%20Đề%2010%20MPL%20Logistics/03%20-%20Thiết%20kế%20và%20dự%20toán/01%20-%20Hiện%20trạng%20MPL.png) + Mục 1.2 báo cáo nhóm. |
-| **CV02** | Chọn dịch vụ chuyển (S1) vs giữ lại (S2, S3); so sánh **IaaS / PaaS / SaaS** theo 4 tiêu chí. | **MC02:** [02 - Kiến trúc sau chuyển đổi.png](../Nộp%20giảng%20viên%20-%20Đề%2010%20MPL%20Logistics/03%20-%20Thiết%20kế%20và%20dự%20toán/02%20-%20Kiến%20trúc%20sau%20chuyển%20đổi.png) + Mục 1.3 & 2.1 báo cáo nhóm. |
-| **CV03** | Chuẩn hóa sơ đồ mục tiêu (*To-Be*), bảng tài nguyên/IP/quyền và điều kiện nghiệm thu **KT1–KT3**; xác nhận chuẩn gốc (*baseline*) **KT1**. | **MC02 & MC03:** [Bảng tài nguyên IP và quyền.csv](../Nộp%20giảng%20viên%20-%20Đề%2010%20MPL%20Logistics/03%20-%20Thiết%20kế%20và%20dự%20toán/Bảng%20tài%20nguyên%20IP%20và%20quyền.csv), [Sơ đồ luồng truy cập.mmd](../Nộp%20giảng%20viên%20-%20Đề%2010%20MPL%20Logistics/03%20-%20Thiết%20kế%20và%20dự%20toán/Sơ%20đồ%20luồng%20truy%20cập.mmd), [KT1_http.json](../Nộp%20giảng%20viên%20-%20Đề%2010%20MPL%20Logistics/05_Minh_chung_kiem_thu/01_Docker_cua_bao_cao/KT1_http.json), [source_manifest.json](../Nộp%20giảng%20viên%20-%20Đề%2010%20MPL%20Logistics/05_Minh_chung_kiem_thu/01_Docker_cua_bao_cao/source_manifest.json). |
+| **CV01** | Kiểm kê 3 dịch vụ **S1** (Web công khai), **S2** (Dữ liệu nghiệp vụ MySQL), **S3** (Chia sẻ tập tin nội bộ SMB) và mô tả mối phụ thuộc. | **MC01:** [01 - Hiện trạng MPL.png](../Đề%2010%20MPL%20Logistics/03%20-%20Thiết%20kế%20và%20dự%20toán/01%20-%20Hiện%20trạng%20MPL.png) + Mục 1.2 báo cáo nhóm. |
+| **CV02** | Chọn dịch vụ chuyển (S1) vs giữ lại (S2, S3); so sánh **IaaS / PaaS / SaaS** theo 4 tiêu chí. | **MC02:** [02 - Kiến trúc sau chuyển đổi.png](../Đề%2010%20MPL%20Logistics/03%20-%20Thiết%20kế%20và%20dự%20toán/02%20-%20Kiến%20trúc%20sau%20chuyển%20đổi.png) + Mục 1.3 & 2.1 báo cáo nhóm. |
+| **CV03** | Chuẩn hóa sơ đồ mục tiêu (*To-Be*), bảng tài nguyên/IP/quyền và điều kiện nghiệm thu **KT1–KT3**; xác nhận chuẩn gốc (*baseline*) **KT1**. | **MC02 & MC03:** [Bảng tài nguyên IP và quyền.csv](../Đề%2010%20MPL%20Logistics/03%20-%20Thiết%20kế%20và%20dự%20toán/Bảng%20tài%20nguyên%20IP%20và%20quyền.csv), [Sơ đồ luồng truy cập.mmd](../Đề%2010%20MPL%20Logistics/03%20-%20Thiết%20kế%20và%20dự%20toán/Sơ%20đồ%20luồng%20truy%20cập.mmd), [KT1_http.json](../Đề%2010%20MPL%20Logistics/05_Minh_chung_kiem_thu/01_Docker_cua_bao_cao/KT1_http.json), [source_manifest.json](../Đề%2010%20MPL%20Logistics/05_Minh_chung_kiem_thu/01_Docker_cua_bao_cao/source_manifest.json). |
 
 - **Liên kết với cả nhóm:** SV1 chốt phạm vi dữ liệu công khai + bảng IP/cổng/quyền -> bàn giao cho **SV2** dựng môi trường đích & Gateway, cho **SV3** chuyển đúng bộ dữ liệu đã lọc, cho **SV4** lập dự toán cùng phạm vi và nghiệm thu **KT1–KT3**.
 - **Mốc kiểm chứng gắn với SV1 trong run báo cáo (`20261116T163608_953213Z`):** **KT1 đạt lúc `16:36:11.496 UTC`** (HTTP 200, `instance = source`, 200 mã vận đơn duy nhất, 3 file, tổng `27.882 byte`).
@@ -67,13 +67,13 @@ Công ty giả định **MPL (Công ty Logistics Minh Phát — 3 kho Hà Nội 
 
 ## 3. Kịch Bản Trình Bày & Thao Tác Trực Tiếp Của SV1 Khi Bảo Vệ
 
-1. **Mở [01 - Hiện trạng MPL.png](../Nộp%20giảng%20viên%20-%20Đề%2010%20MPL%20Logistics/03%20-%20Thiết%20kế%20và%20dự%20toán/01%20-%20Hiện%20trạng%20MPL.png):** Chỉ rõ 3 dịch vụ S1/S2/S3, chỉ mũi tên **"Xuất bản đã lọc"** từ S2 sang S1 để chứng minh S1 không truy vấn trực tiếp MySQL và không chứa thông tin cá nhân khách hàng.
-2. **Mở [02 - Kiến trúc sau chuyển đổi.png](../Nộp%20giảng%20viên%20-%20Đề%2010%20MPL%20Logistics/03%20-%20Thiết%20kế%20và%20dự%20toán/02%20-%20Kiến%20trúc%20sau%20chuyển%20đổi.png) và [Bảng tài nguyên IP và quyền.csv](../Nộp%20giảng%20viên%20-%20Đề%2010%20MPL%20Logistics/03%20-%20Thiết%20kế%20và%20dự%20toán/Bảng%20tài%20nguyên%20IP%20và%20quyền.csv):** Giải thích vì sao chuyển S1 lên IaaS (`2 vCPU / 4 GiB / 80 GiB`, HTTPS 443, đẩy qua SSH, backup 20 GiB), giữ S2/S3 tại trụ sở, và giải thích ô **"Nguồn Web cũ"** (giữ trong kỳ quay lui + đóng thay đổi xuất bản).
+1. **Mở [01 - Hiện trạng MPL.png](../Đề%2010%20MPL%20Logistics/03%20-%20Thiết%20kế%20và%20dự%20toán/01%20-%20Hiện%20trạng%20MPL.png):** Chỉ rõ 3 dịch vụ S1/S2/S3, chỉ mũi tên **"Xuất bản đã lọc"** từ S2 sang S1 để chứng minh S1 không truy vấn trực tiếp MySQL và không chứa thông tin cá nhân khách hàng.
+2. **Mở [02 - Kiến trúc sau chuyển đổi.png](../Đề%2010%20MPL%20Logistics/03%20-%20Thiết%20kế%20và%20dự%20toán/02%20-%20Kiến%20trúc%20sau%20chuyển%20đổi.png) và [Bảng tài nguyên IP và quyền.csv](../Đề%2010%20MPL%20Logistics/03%20-%20Thiết%20kế%20và%20dự%20toán/Bảng%20tài%20nguyên%20IP%20và%20quyền.csv):** Giải thích vì sao chuyển S1 lên IaaS (`2 vCPU / 4 GiB / 80 GiB`, HTTPS 443, đẩy qua SSH, backup 20 GiB), giữ S2/S3 tại trụ sở, và giải thích ô **"Nguồn Web cũ"** (giữ trong kỳ quay lui + đóng thay đổi xuất bản).
 3. **Thao tác kiểm tra KT1 (khi đang chạy demo tương tác ở mốc KT1):**
    ```powershell
    curl.exe -i http://127.0.0.1:18080/health
    ```
-   Xác nhận trả về `HTTP/1.0 200 OK`, header `X-MPL-Instance: source`, nội dung `{"status": "ok", "instance": "source"}`, sau đó mở [KT1_http.json](../Nộp%20giảng%20viên%20-%20Đề%2010%20MPL%20Logistics/05_Minh_chung_kiem_thu/01_Docker_cua_bao_cao/KT1_http.json) và [source_manifest.json](../Nộp%20giảng%20viên%20-%20Đề%2010%20MPL%20Logistics/05_Minh_chung_kiem_thu/01_Docker_cua_bao_cao/source_manifest.json) chỉ rõ 200 vận đơn, 3 file, `27.882 byte`.
+   Xác nhận trả về `HTTP/1.0 200 OK`, header `X-MPL-Instance: source`, nội dung `{"status": "ok", "instance": "source"}`, sau đó mở [KT1_http.json](../Đề%2010%20MPL%20Logistics/05_Minh_chung_kiem_thu/01_Docker_cua_bao_cao/KT1_http.json) và [source_manifest.json](../Đề%2010%20MPL%20Logistics/05_Minh_chung_kiem_thu/01_Docker_cua_bao_cao/source_manifest.json) chỉ rõ 200 vận đơn, 3 file, `27.882 byte`.
 
 ---
 

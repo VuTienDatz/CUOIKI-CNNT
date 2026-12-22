@@ -123,7 +123,7 @@ flowchart LR
 > **Quy tắc vàng khi vào phòng thi:**
 > - Thầy hỏi **nhóm trước** (nhìn thẳng vào sơ đồ `02 - Kiến trúc sau chuyển đổi.png` và bảng chi phí), sau đó mới hỏi **từng cá nhân**.
 > - **Cấm tuyệt đối câu "phần này bạn khác làm / bạn khác tính"** — ai cũng phải nắm trọn 7 câu chung dưới đây!
-> - **2 chi tiết nhỏ đã rà sẵn:** (1) Trang 11 báo cáo nhóm còn chữ `lab.route` -> giải thích đó là hàm `route()` trong `Cong_cu/thao_tac_di_chuyen.py` (tên file bản nháp trước khi Việt hóa là `lab.py`); (2) Thư mục nộp `Nộp giảng viên - Đề 10 MPL Logistics` đã kiểm tra `python 06_Ma_nguon_va_chay_lai/Cong_cu/kiem_tra_ho_so.py` -> **`PASS 112/112`**.
+> - **2 chi tiết nhỏ đã rà sẵn:** (1) Trang 11 báo cáo nhóm còn chữ `lab.route` -> giải thích đó là hàm `route()` trong `Cong_cu/thao_tac_di_chuyen.py` (tên file bản nháp trước khi Việt hóa là `lab.py`); (2) Thư mục nộp `Đề 10 MPL Logistics` đã kiểm tra `python 06_Ma_nguon_va_chay_lai/Cong_cu/kiem_tra_ho_so.py` -> **`PASS 112/112`**.
 
 ### 4.1. 7 câu hỏi nóng hổi thầy vừa hỏi nhóm cùng đề
 
